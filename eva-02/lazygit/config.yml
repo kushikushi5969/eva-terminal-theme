@@ -3,23 +3,10 @@ gui:
   nerdFontsVersion: "3"
   timeFormat: "2006-01-02 15:04:05"
   shortTimeFormat: "15:04:05"
-  # テーマカラー｜EVA-02
-  authorColors:
-    "kussy": "#006400"
-    "kushikushi5969": "#006400"
-    "*": "#d2691e"
-  branchColors:
-    "main": "#ffffff"
-    "master": "#ffffff"
-    "feat": "#008000"
-    "feature": "#008000"
-    "issue": "#008000"
-    "hotfix": "#ff0000"
   theme:
     # デフォルトテキスト
     defaultFgColor:
       - "#d2691e"
-
     # 選択された行
     selectedLineBgColor:
       - "#000000"
@@ -32,12 +19,22 @@ gui:
     activeBorderColor:
       - "#006400" # アクティブ
       - bold
-
     # 最下部のキーバインド関連テキスト
     optionsTextColor:
       - "#b22222"
-
     cherryPickedCommitFgColor:
       - "#b22222"
     cherryPickedCommitBgColor:
       - "#000000"
+    # テーマカラー｜EVA-02
+    authorColors:
+      "kussy": "#006400"
+      "kushikushi5969": "#006400"
+      "*": "#d2691e"
+    branchColorPatterns:
+      "^main(/|$)": "#ffffff"
+      "^master(/|$)": "#ffffff"
+      "^feat(/|$)": "#008000"
+      "^feature(/|$)": "#008000"
+      "^issue(/|$)": "#008000"
+      "^hotfix(/|$)": "#ff0000"

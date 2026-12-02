@@ -1,0 +1,9 @@
+# Local Claude Code instructions
+CLAUDE.md
+
+# macOS
+.DS_Store
+
+# Backups
+*.bak
+*.bak.*

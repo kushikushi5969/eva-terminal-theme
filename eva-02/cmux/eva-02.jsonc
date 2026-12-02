@@ -1,0 +1,24 @@
+// EVA-02 theme for cmux
+// Merge these keys into ~/.config/cmux/cmux.json, then run `cmux reload-config`.
+// Terminal colors come from the Ghostty theme (theme = eva-02).
+{
+  "app": {
+    "accentColor": "#FF9900"
+  },
+  "sidebarAppearance": {
+    "matchTerminalBackground": true
+  },
+  "notifications": {
+    "paneFlashColor": "#990000"
+  },
+  "workspaceColors": {
+    "selectionColor": "#990000",
+    "notificationBadgeColor": "#FF9900",
+    "colors": {
+      "EVA-02 Red": "#990000",
+      "EVA-02 Orange": "#FF6600",
+      "Entry Plug Green": "#339900",
+      "NERV Red": "#CC0000"
+    }
+  }
+}
