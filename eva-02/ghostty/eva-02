@@ -1,0 +1,24 @@
+# EVA-02 theme for Ghostty
+# Usage: theme = eva-02   (place this file in ~/.config/ghostty/themes/)
+background = #0F0F0F
+foreground = #FF9900
+cursor-color = #339900
+cursor-text = #000000
+selection-background = #990000
+selection-foreground = #F4AD3B
+palette = 0=#000000
+palette = 1=#990000
+palette = 2=#5BA32E
+palette = 3=#999900
+palette = 4=#990000
+palette = 5=#FF6600
+palette = 6=#5BA32E
+palette = 7=#797979
+palette = 8=#797979
+palette = 9=#CC0000
+palette = 10=#00CC33
+palette = 11=#CCCC00
+palette = 12=#CC0000
+palette = 13=#FF9900
+palette = 14=#00CC33
+palette = 15=#D6D6D6
