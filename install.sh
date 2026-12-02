@@ -7,6 +7,7 @@
 # - iTerm2 / Terminal.app : prints how to import (they can't be linked)
 #
 # Existing files are moved to <file>.bak.<timestamp> before linking.
+# Existing symlinks (e.g. stale ones after moving the repo) are replaced without backup.
 set -euo pipefail
 
 REPO="$(cd "$(dirname "$0")" && pwd)"
@@ -33,7 +34,11 @@ link() {
     echo "ok:   $dst (already linked)"
     return
   fi
-  if [ -e "$dst" ] || [ -L "$dst" ]; then
+  if [ -L "$dst" ]; then
+    # A symlink holds no data (often a stale link after the repo moved): replace it
+    echo "relink: $dst (was -> $(readlink "$dst"))"
+    rm "$dst"
+  elif [ -e "$dst" ]; then
     mv "$dst" "$dst.bak.$STAMP"
     echo "backup: $dst -> $dst.bak.$STAMP"
   fi
